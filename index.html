@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Out the Door</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- intro screen -->
+  <div id="intro" class="screen">
+    <h1>Out the Door</h1>
+    <p class="line">It's 7:40 on a weekday morning.</p>
+    <p class="line">You have a bus to catch.</p>
+    <p class="line">You're blind, and you've done this a thousand times.</p>
+    <p class="line">Today you'll do it with your hands, your ears and your echo.</p>
+    <button id="startBtn" class="line">Start the morning</button>
+    <p class="line small">Headphones recommended. Best on a computer.</p>
+  </div>
+
+  <!-- game screen -->
+  <div id="game" class="screen hidden">
+    <div id="topbar">
+      <div>
+        <span id="roomName">Bedroom</span>
+        <span id="goal">Find the door</span>
+      </div>
+      <button id="lightsBtn">Lights: off (L)</button>
+    </div>
+
+    <div id="room"></div>
+
+    <p id="caption"></p>
+    <p id="controls">WASD: walk &nbsp; | &nbsp; Mouse: feel (within reach) &nbsp; | &nbsp; Click / Space: echo &nbsp; | &nbsp; L: lights</p>
+  </div>
+
+  <!-- ending screen -->
+  <div id="ending" class="screen hidden">
+    <h1>You made it out the door.</h1>
+    <p>Here is every room you walked through, with the lights on. Each dot is a step you took without seeing.</p>
+
+    <div id="maps"></div>
+
+    <div id="facts">
+      <h2>Worth knowing</h2>
+      <p>In 2022, about 2.2 million Canadians aged 15 and over had a seeing disability.</p>
+      <p>Some blind people get around using tongue clicks and the echoes that come back. In expert echolocators, those echoes are processed in parts of the brain usually used for vision.</p>
+      <p>Echolocation can be learned. In a 10-week training study, both blind and sighted beginners got better at it.</p>
+      <p>Many crosswalks have accessible signals: a locator tone ticks once a second so people can find the button, and a rapid tick means it's time to walk.</p>
+      <p>Blindness is a different way of moving through the world, not the end of it.</p>
+      <p><a href="https://www.cnib.ca" target="_blank">Learn more at CNIB</a></p>
+    </div>
+
+    <button id="replayBtn">Replay</button>
+  </div>
+
+  <div id="fade"></div>
+
+  <!-- sounds -->
+  <audio id="clickSound" src="audio/click.mp3" preload="auto"></audio>
+  <audio id="bumpSound" src="audio/bump.mp3" preload="auto"></audio>
+  <audio id="stepSound" src="audio/step.mp3" preload="auto"></audio>
+  <audio id="doorSound" src="audio/door.mp3" preload="auto"></audio>
+  <audio id="kettleSound" src="audio/kettle.mp3" preload="auto"></audio>
+  <audio id="keysSound" src="audio/keys.mp3" preload="auto"></audio>
+  <audio id="phoneSound" src="audio/phone.mp3" preload="auto" loop></audio>
+  <audio id="trafficSound" src="audio/traffic.mp3" preload="auto" loop></audio>
+  <audio id="tickSound" src="audio/tick.mp3" preload="auto" loop></audio>
+  <audio id="walkSound" src="audio/walk.mp3" preload="auto" loop></audio>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
